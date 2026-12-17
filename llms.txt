@@ -1,0 +1,19 @@
+# python-bounce-suppression-diagnostics-suppression-devtools-p
+
+> Python service for hard-bounce suppression and release diagnostics.
+
+## What this repository proves
+
+User outcome: A focused event decision that can be tested before a release cutover.
+Use case: bounce-suppression
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.email.suppression.add`
+
+Infrai capabilities used: email.suppression.check, email.suppression.add, email.event.list
+Runnable entry points: see README.md
+Verification sources: `tests/test_bounce_policy.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
